@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Vibe Coding Insights Mock Data",
+    "note": "Mock data derived from research findings cited in vibe_coding_dashboard_prompt.md"
+  },
+  "filters": {
+    "years": [2023, 2024, 2025],
+    "developerTypes": ["Junior", "Mid", "Senior", "Non-developer"],
+    "tools": ["AI-assisted", "Traditional"]
+  },
+  "adoption": {
+    "globalOverTime": [
+      {"year": 2023, "percent": 28},
+      {"year": 2024, "percent": 36},
+      {"year": 2025, "percent": 44}
+    ],
+    "regions": [
+      {"region": "Asia-Pacific", "percent": 40.7},
+      {"region": "Europe", "percent": 18.1},
+      {"region": "North America", "percent": 13.9},
+      {"region": "LATAM", "percent": 13.8},
+      {"region": "India", "percent": 16.7}
+    ],
+    "developerUsage": [
+      {"label": "US daily usage", "percent": 92},
+      {"label": "Global weekly usage", "percent": 82}
+    ],
+    "callouts": [
+      {"label": "Fortune 500 adoption", "value": 87, "suffix": "%", "note": "Enterprises using at least one vibe coding platform"},
+      {"label": "YC W25 heavy AI codebases", "value": 21, "suffix": "%", "note": "Startups with ~91% AI-generated code"}
+    ]
+  },
+  "productivity": {
+    "productivityBySeniority": [
+      {"type": "Junior", "percent": 58},
+      {"type": "Mid", "percent": 71},
+      {"type": "Senior", "percent": 81},
+      {"type": "Non-developer", "percent": 62}
+    ],
+    "speedByTask": [
+      {"task": "Boilerplate", "percent": 81},
+      {"task": "CRUD", "percent": 55},
+      {"task": "Complex algorithms", "percent": 18}
+    ],
+    "overallGains": [
+      {"metric": "Developers reporting higher productivity", "value": 74, "unit": "%"},
+      {"metric": "Faster task completion", "value": 51, "unit": "%"}
+    ],
+    "codeShare": {"year": 2024, "percent": 41, "lines_billion": 256},
+    "caveats": [
+      {"label": "Debugging took longer than from-scratch", "percent": 63}
+    ]
+  },
+  "market": {
+    "marketSize": [
+      {"year": 2023, "usd_billion": 3.1},
+      {"year": 2024, "usd_billion": 3.9},
+      {"year": 2025, "usd_billion": 4.7},
+      {"year": 2026, "usd_billion": 8.4},
+      {"year": 2027, "usd_billion": 12.3}
+    ],
+    "industryAdoption": [
+      {"industry": "Tech Startups", "percent": 68},
+      {"industry": "Digital Agencies", "percent": 61},
+      {"industry": "E-commerce", "percent": 49},
+      {"industry": "Finance", "percent": 27},
+      {"industry": "Healthcare", "percent": 22}
+    ],
+    "workforce": [
+      {"label": "Junior job postings drop (2022-2025)", "percent": 70},
+      {"label": "Young dev employment decline (22-25)", "percent": 16}
+    ],
+    "newRoles": ["AI Code Reviewer", "AI Tooling Integrator", "Prompt Engineer"]
+  },
+  "education": {
+    "noviceComprehension": [
+      {"label": "Novices fully comprehended AI code", "percent": 33},
+      {"label": "Juniors deployed AI code without full understanding", "percent": 40}
+    ],
+    "nonDeveloperUsage": [
+      {"label": "Non-developers among vibe coding users", "percent": 63}
+    ],
+    "nonDevBuilds": [
+      {"label": "UI prototypes", "percent": 44},
+      {"label": "Full-stack apps", "percent": 20},
+      {"label": "Personal tools", "percent": 11}
+    ],
+    "sentiment": [
+      {"year": 2023, "percent": 70},
+      {"year": 2024, "percent": 68},
+      {"year": 2025, "percent": 64}
+    ]
+  },
+  "risks": {
+    "vulnerabilities": [
+      {"label": "Vulnerable AI-generated code", "percent": 40},
+      {"label": "Non-vulnerable", "percent": 60}
+    ],
+    "qaPractices": [
+      {"label": "Skipped QA entirely", "percent": 36},
+      {"label": "Thorough manual testing", "percent": 29},
+      {"label": "Some testing", "percent": 35}
+    ],
+    "leaderConcerns": [
+      {"label": "R&D leaders concerned about security/privacy", "percent": 75}
+    ],
+    "caseStudies": [
+      {
+        "title": "Scaling wall",
+        "summary": "Startup shipped 95% AI-generated code in 2025 and later rewrote core services due to compounding technical debt."
+      },
+      {
+        "title": "Security incident",
+        "summary": "AI-generated SQL handling introduced injection flaws; breach surfaced after limited QA."
+      }
+    ],
+    "callouts": [
+      {"label": "Fast but Flawed", "note": "Most common descriptor of AI code quality in practitioner accounts"}
+    ]
+  }
+}
